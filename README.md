@@ -51,3 +51,6 @@ py predict.py
 
 ## 🎨 UI Highlights
 The application features a fully custom-styled CSS layout overriding default Streamlit elements to provide a "wow" factor, utilizing gradients, rounded corners, drop shadows, and responsive hover states.
+
+##Live DEMO:
+https://sentiment-ai-k2fe.onrender.com
